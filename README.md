@@ -4,6 +4,9 @@ Selected coursework, exercises, and presentations from the ALMA master's program
 
 ## Contents
 
+### Stochastic Processes
+Solutions and implementations for selected stochastic processes exercises
+
 ### Graph Theory
 Solutions and implementations for selected graph theory exercises.
 
