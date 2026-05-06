@@ -5,13 +5,16 @@ Selected coursework, exercises, and presentations from the ALMA master's program
 ## Contents
 
 ### Stochastic Processes
-Solutions and implementations for selected stochastic processes exercises
+Solutions and implementations for selected stochastic processes exercises.
 
 ### Graph Theory
 Solutions and implementations for selected graph theory exercises.
 
 ### Approximation Algorithms
 Course exercises related to approximation techniques and algorithmic problem solving.
+
+### Computational Geometry
+Algorithms given in pseudocodes and course exercises with solutions.
 
 ### Presentations
 Selected presentations prepared as part of graduate coursework.
